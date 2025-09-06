@@ -1,0 +1,40 @@
+
+/* --- CSS CHO CON TRỎ PHI THUYỀN MỚI --- */
+
+#cursor {
+  /* Các thuộc tính quan trọng giữ lại */
+  position: fixed; /* Giữ con trỏ trong khung nhìn */
+  pointer-events: none; /* Cho phép click xuyên qua phi thuyền */
+  z-index: 9999; /* Đảm bảo phi thuyền nổi lên trên mọi thứ */
+  
+  /* Căn chỉnh vị trí để đầu phi thuyền nằm ở con trỏ chuột */
+  /* Thay vì top/left mặc định, ta dùng transform để tinh chỉnh */
+  transform: translate(-25px, -15px);
+  
+  /* Hiệu ứng chuyển động mượt mà khi xoay */
+  transition: transform 0.2s ease-out; 
+}
+
+#cursor img {
+  /* Đặt kích thước cho phi thuyền */
+  width: 50px; 
+  height: auto; /* Tự động tính chiều cao để giữ tỷ lệ */
+  
+  /* Hiệu ứng phát sáng cho phi thuyền */
+  filter: drop-shadow(0 0 3px #00ffff) 
+          drop-shadow(0 0 8px #00ffff);
+}
+
+
+body:hover #cursor {
+    transform: translate(-1px, 5px) rotate(15deg) scale(0.8);
+}
+
+.element {
+  position: absolute;
+  color: #FF008D; /* Glowing text color */  
+  pointer-events: none;
+  font-size: 1em;
+  transform: translate(-50%, -50%); /* Centers the text on the cursor */
+  transition: 1s; /* The animation will take 1 second to complete */
+}
