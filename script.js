@@ -243,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
             await Promise.all(readerPromises);
             // Sau khi tất cả đã xong, mới chuyển trang
             // !!! THAY BẰNG ĐỊA CHỈ WEB 2 CỦA BẠN !!!
-            window.location.href = 'http://127.0.0.1:5500/Project_t%E1%BB%B1%20l%C3%A0m/2-cute1.html%20-%20Copy/cute.html';
+            window.location.href = 'https://q1u4a0n9.github.io/HBPD1/';
         } catch (error) {
             console.error("Lỗi khi đọc file ảnh:", error);
             alert("Đã xảy ra lỗi khi tải ảnh lên. Vui lòng thử lại.");
